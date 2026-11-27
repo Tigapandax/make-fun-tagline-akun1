@@ -1,3 +1,8 @@
+// make.fun entry: one-line tagline (<=100 chars) for
+// "One Line, One Week: The make.fun Tagline".
+// Gate: the sealed scorer reads /output/entry.txt (UTF-8, 1-100 chars,
+// not only whitespace). Printing to stdout alone scores Valid 0, so this
+// program writes the line to $MAKEFUN_OUTPUT_DIR/entry.txt.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
